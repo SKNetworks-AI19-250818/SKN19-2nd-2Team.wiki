@@ -3,7 +3,7 @@ Welcome to the SKN19-2nd-2Team wiki!
 ## 목차
 [[1. 프로젝트 개요 (Overview)]]
 
-[[2. 데이터 및 문제정의 (Data & Problem Definition)]]
+[[2. 데이터 및 문제정의 (Data & Problem)]]
 
 [[3. 모델링 과정 (Modeling)]]
 
